@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Process note: Teriparatide, Studio 5b</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 14mm 15mm; }
+body { font: 9.6pt/1.42 "Atkinson Hyperlegible", sans-serif; color: #16213e; margin: 0; }
+h1 { font: 600 19pt/1 "Unbounded", sans-serif; letter-spacing: -.02em; margin: 0 0 2pt; }
+.sub { color: #5c6a8a; margin: 0 0 9pt; }
+h2 { font: 700 10.5pt "Atkinson Hyperlegible"; margin: 9pt 0 2pt; color: #14a38b; }
+p { margin: 0 0 4pt; }
+ul { margin: 0 0 4pt; padding-left: 13pt; } li { margin-bottom: 1.5pt; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16pt; }
+.fill { background: #fff3c4; }
+.small { font-size: 8.4pt; color: #3c4868; }
+</style></head><body>
+<h1>Meera's bones: process note</h1>
+<p class="sub">Sai Rajasree Kasturi · Studio 5b · Molecule: teriparatide · Format: interactive website · <span class="fill">[live link]</span></p>
+
+<h2>Concept</h2>
+<p>One continuous scroll story instead of a page of sections. Meera, 67 (fictional), breaks her wrist; we dive into her bone, meet the two crews that rebuild it, meet the messenger molecule, and follow her daily dose, until she climbs the same steps months later. The idea the reader should leave with: <b>same messenger, different timing, opposite result.</b></p>
+
+<div class="cols">
+<div>
+<h2>Why teriparatide, and why a website</h2>
+<p>Teriparatide's mechanism is about <i>timing</i>: parathyroid hormone kept high all the time favours bone breakdown, while a short daily pulse favours the bone builders. Timing is hard to show on paper and natural to show interactively, so the medium carries the science. It is also a less obvious choice than omeprazole, so the entry stands out.</p>
+
+<h2>How the brief maps onto the story</h2>
+<ul>
+<li><b>What it treats:</b> the fall; osteoporosis as "a sponge with bigger holes".</li>
+<li><b>What it is:</b> a 3D necklace of 84 beads (amino acids); teriparatide copies the first 34. Made by programmed bacteria.</li>
+<li><b>How it works:</b> the timing dial. The reader switches "Always on" vs "Quick daily nudge" and watches real bone footage thin out or fill in.</li>
+<li><b>How it's taken:</b> daily pen injection, and why not a tablet (a protein would be digested).</li>
+<li><b>Insights:</b> it boosts the builders while most osteoporosis medicines slow demolition; a hormone's timing turned into a medicine.</li>
+</ul>
+
+<h2>Key design decisions</h2>
+<ul>
+<li><b>One metaphor all the way through:</b> bone as a building site with two crews. Builders teal, demolition magenta, messenger gold, and these colours never change meaning.</li>
+<li><b>A dark, cinematic stage,</b> modelled on premium biotech product sites, so the glowing crews and molecule carry the eye. The page opens on the molecule itself, a stylised gold coil beside its glowing name, and the camera later flies through Meera's wrist into the bone, so "inside her bone" is a place, not a diagram.</li>
+<li><b>Film that moves with the scroll.</b> Eight short animated scenes (the fall, the fly-in, the crews, the molecule, the dose's journey) are cut into frames and scrubbed by scrolling, so the reader controls the pace. Where the reader should test the science, the page is hands-on and coded: an age slider for bone loss, the timing dial, and two stacking cards: a treatment switch over the crews footage, and a press-or-tap button for timing.</li>
+<li><b>Copy one beat at a time,</b> 1-2 short sentences each. Unbounded for headlines, Atkinson Hyperlegible (designed for low-vision readers) for body text.</li>
+</ul>
+</div>
+<div>
+<h2>Explaining simply without changing the science</h2>
+<ul>
+<li>Everyday word first, science word once: "builders (osteoblasts)". At most three science terms on the page; no "receptor", "anabolic" or "half-life".</li>
+<li>Claims are checked against the US FDA Forteo label and a 2022 review (sources in the site footer). No "cure" or "regrow"; the outcome is phrased as "helps build new bone and lowers the chance of fractures".</li>
+<li><b>Simplifications, stated on the page:</b> the dial compresses months into 7 days and uses an illustrative model, not real data; the crews are a metaphor for cell activity.</li>
+</ul>
+
+<h2>Testing</h2>
+<p class="fill">[Fill in after your test: who read it (role, no science background), what confused them, and what you changed.]</p>
+<p>Checked on desktop and a phone-sized screen, with keyboard only, with reduced motion (still frames) and without 3D support (2D fallbacks).</p>
+
+<h2>AI use</h2>
+<ul>
+<li><b>Claude (Anthropic), via Claude Code:</b> helped compare the three molecules and story concepts; checked facts against the FDA label and review sources; drafted story copy; wrote the site code (HTML/CSS/JavaScript, GSAP scroll animation, Three.js 3D scenes); drew the SVG illustrations in code; drafted this note.</li>
+<li class="fill">[ChatGPT: say what you used it for, or delete this line.]</li>
+<li><b>My role:</b> chose the molecule, the website format, the nested Meera-and-dose story and the mix of flat and 3D; directed and reviewed each version; <span class="fill">[list your own edits: wording, colours, layout changes]</span>.</li>
+<li><b>Google Gemini:</b> generated the pictures and the eight animated scenes, from prompts drafted with Claude to match the site's palette, lighting and colour code; I generated, picked and placed the results. Two were rejected or trimmed for accuracy (a molecule drawn with made-up atoms; a coil that looked like DNA). The bead count, slider, dial and comparisons are coded, not generated.</li>
+</ul>
+<p class="small">Sources: FDA FORTEO prescribing information (2026); "Teriparatide and Osteosarcoma Risk" review (2022), PMC9465003; UniProt P01270 (parathyroid hormone).</p>
+</div>
+</div>
+</body></html>

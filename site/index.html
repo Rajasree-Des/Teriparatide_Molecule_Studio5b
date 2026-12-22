@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meera's bones: how teriparatide works</title>
+<meta name="description" content="A visual story explaining teriparatide, an osteoporosis medicine, for people without a science background.">
+<meta name="theme-color" content="#05070b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Unbounded:wght@200;300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<a class="skip" href="#s5">Skip to the interactive part</a>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="#s0"><b class="tp-brand">Teriparatide</b><span>, explained</span></a>
+  <nav class="chapters" aria-label="Chapters">
+    <ol>
+      <li><a href="#s1" data-ch="s1"><span>The fall</span></a></li>
+      <li><a href="#s2" data-ch="s2"><span>Inside</span></a></li>
+      <li><a href="#s3" data-ch="s3"><span>Two crews</span></a></li>
+      <li><a href="#s4" data-ch="s4"><span>The molecule</span></a></li>
+      <li><a href="#s5" data-ch="s5"><span>Timing</span></a></li>
+      <li><a href="#s6" data-ch="s6"><span>The dose</span></a></li>
+      <li><a href="#s7" data-ch="s7"><span>Different</span></a></li>
+      <li><a href="#s8" data-ch="s8"><span>Months later</span></a></li>
+    </ol>
+  </nav>
+</header>
+<div id="progress" aria-hidden="true"><span></span></div>
+
+<main>
+
+<!-- 0: Title -->
+<section class="scene scene-title hero" id="s0" aria-labelledby="t0">
+  <div class="pin">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-left">
+      <p class="hero-word" aria-hidden="true">Teriparatide</p>
+      <h1 id="t0" class="title"><span class="sr-only">Teriparatide, explained. </span><span>Meera's bones</span> <span>are being rebuilt</span> <span>every day.</span></h1>
+      <p class="lede">Lately, the builders are losing. This is the story of a medicine that helps them win.</p>
+      <a class="hero-cta" href="#s1">Start Meera's story<i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v11M3 8.5 8 13l5-4.5"/></svg></i></a>
+    </div>
+    <div class="hero-mol" aria-hidden="true"><div class="tilt"><img src="img/hero-molecule.jpg" alt="" width="1800" height="1800" fetchpriority="high"></div></div>
+  </div>
+</section>
+
+<!-- 1: The fall — what it treats -->
+<section class="scene" id="s1" aria-label="What it treats: osteoporosis">
+  <div class="pin">
+    <div class="scene-art" id="art1">
+      <img class="ai" data-src="img/meera-stairs.jpg" alt="Meera, an older woman in a blue cardigan, at the top of a staircase">
+      <img class="ai ai-2" data-src="img/meera-fall.jpg" alt="Meera sitting at the bottom of the stairs, holding her wrist">
+      <canvas class="film" data-film="fall" aria-hidden="true"></canvas>
+      <div class="art-fallback"></div>
+    </div>
+    <div class="copy">
+      <p class="chapter-no">01</p>
+      <p class="beat">Meera is 67. One evening, she misses a step.</p>
+      <p class="beat">It's a small fall. But her wrist breaks.</p>
+      <p class="beat">Her doctor explains: Meera has <strong>osteoporosis</strong>.</p>
+      <div class="beat"><p>Her bones have slowly turned porous, like a sponge with bigger and bigger holes. Weak bones like these break easily, most often at the hip, spine or wrist.</p><div class="years" id="years">
+        <div class="years-view"><canvas aria-hidden="true"></canvas><img src="img/crews-thinning.jpg" alt="" class="years-still"><span class="years-age"><b data-age>30</b> years old</span></div>
+        <label class="years-label" for="years-range">Drag to age the bone</label>
+        <input id="years-range" type="range" min="0" max="100" value="0" step="0.5">
+        <p class="years-say" data-say aria-live="polite"></p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2: The dive -->
+<section class="scene" id="s2" aria-label="Inside the bone">
+  <div class="bleed" aria-hidden="true"><canvas class="film" data-film="flyin" aria-hidden="true"></canvas></div>
+  <div class="pin">
+    <div class="scene-art" id="art2">
+      <img class="ai" data-src="img/wrist-xray.jpg" alt="Meera's wrist, with the broken bone glowing through the skin">
+      <div class="art-fallback"></div>
+    </div>
+    <div class="copy">
+      <p class="chapter-no">02</p>
+      <p class="beat">To see why, let's go inside her bone.</p>
+      <p class="beat">Inside, bone isn't solid. It's a living mesh, and it is being rebuilt all the time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3: The two crews -->
+<section class="scene" id="s3" aria-label="The two crews">
+  <div class="bleed" aria-hidden="true"><canvas class="film" data-film="crews" aria-hidden="true"></canvas><canvas class="film" data-film="thinning" aria-hidden="true"></canvas></div>
+  <div class="pin">
+    <div class="scene-art" id="art3"><img class="ai" data-src="img/crews.jpg" alt="Inside the bone mesh: a row of small teal builder cells and one large pink demolition cell"><div class="art-fallback"></div></div>
+    <div class="copy">
+      <p class="chapter-no">03</p>
+      <p class="beat">Two crews work here, every single day.</p>
+      <p class="beat"><span class="dot dot-build"></span><b class="c-build">Builders</b> lay down new bone. Scientists call them osteoblasts.</p>
+      <p class="beat"><span class="dot dot-demo"></span><b class="c-demo">Demolition</b> clears away old bone. Scientists call them osteoclasts.</p>
+      <p class="beat">In a healthy body, the two crews stay in balance.</p>
+      <p class="beat">In Meera's bones, demolition has been winning for years. The mesh is thinning.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4: Meet the messenger — what it is -->
+<section class="scene" id="s4" aria-label="What teriparatide is">
+  <div class="pin">
+    <div class="scene-art">
+      <div class="mount3d" id="molecule-3d" aria-hidden="true"></div>
+      <canvas class="film" data-film="molecule" aria-hidden="true"></canvas>
+      <img class="ai-helix" src="img/helix.jpg" alt="" aria-hidden="true">
+      <div class="fallback-svg" id="molecule-fallback" role="img" aria-label="A chain of 84 beads. The first 34 are highlighted: that part is teriparatide."></div>
+      <p class="hud hud-tl" aria-hidden="true">Parathyroid hormone<br><span>84 amino acids</span></p>
+      <p class="hud hud-br" aria-hidden="true">Teriparatide<br><span>first 34</span></p>
+    </div>
+    <div class="copy">
+      <p class="chapter-no">04</p>
+      <p class="beat">Both crews take orders from a messenger: a natural hormone called <b class="c-gold">parathyroid hormone</b>.</p>
+      <p class="beat">It's a protein, built like a necklace of 84 beads. Each bead is a small building block called an amino acid.</p>
+      <p class="beat">The first 34 beads carry the message.</p>
+      <div class="beat"><p><strong>Teriparatide</strong> is a copy of just those 34, made by bacteria that have been programmed to build it.</p>
+      <ul class="facts" aria-label="Teriparatide at a glance">
+        <li><b>Type</b> A short protein (a peptide)</li>
+        <li><b>Size</b> 34 amino acids</li>
+        <li><b>Made by</b> Programmed bacteria</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5: The timing dial — how it works -->
+<section class="scene scene-dial" id="s5" aria-labelledby="t5">
+  <div class="dial-wrap">
+    <div class="dial-intro">
+      <p class="chapter-no">05</p>
+      <h2 id="t5">But wait. Meera's body already makes this messenger. How can more of it help?</h2>
+      <p>The answer is timing. Try both and watch her bone.</p>
+    </div>
+    <div class="dial-stage">
+      <div class="dial-art">
+        <canvas class="dial-film" id="dial-film" aria-hidden="true"></canvas>
+        <div class="fallback-svg" id="lattice-fallback" aria-hidden="true"></div>
+        <div class="meter" id="dial-meter" aria-hidden="true">
+          <span class="m-demo">Bone lost</span>
+          <div class="m-track"><div class="m-needle"></div></div>
+          <span class="m-build">Bone gained</span>
+        </div>
+      </div>
+      <div class="dial-panel">
+        <div class="seg" role="group" aria-label="Messenger timing">
+          <button type="button" id="mode-constant" aria-pressed="false">Always on</button>
+          <button type="button" id="mode-pulse" aria-pressed="true">Quick daily nudge</button>
+        </div>
+        <svg id="dial-chart" viewBox="0 0 420 170" role="img" aria-labelledby="chart-title"><title id="chart-title">Messenger level over 7 days</title></svg>
+        <div class="scrub">
+          <button type="button" id="dial-play" class="play">Play 7 days</button>
+          <label for="dial-day" class="sr-only">Day</label>
+          <input type="range" id="dial-day" min="0" max="168" step="1" value="168">
+          <output id="dial-day-out" for="dial-day">Day 7</output>
+        </div>
+        <p id="dial-result" class="result" aria-live="polite"></p>
+        <p class="takeaway">Same messenger. Different timing. Opposite result.</p>
+        <p class="note">Simplified picture. In real life, new bone builds up over months of treatment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6: How it's taken -->
+<section class="scene" id="s6" aria-label="How it is taken">
+  <div class="pin">
+    <div class="scene-art" id="art6">
+      <img class="ai ai-pen" data-src="img/pen.jpg" alt="A slim injection pen with a gold cap">
+      <canvas class="film" data-film="journey" aria-hidden="true"></canvas>
+      <canvas class="film" data-film="docking" aria-hidden="true"></canvas>
+      <div class="art-fallback"></div>
+    </div>
+    <div class="copy">
+      <p class="chapter-no">06</p>
+      <p class="beat">So Meera gets her messenger in short bursts.</p>
+      <p class="beat">Once a day, she gives herself a small injection under the skin of her thigh or belly, using a pen.</p>
+      <p class="beat">Why not a tablet? Teriparatide is a protein. Her stomach would digest it like food.</p>
+      <p class="beat">From under the skin it slips into her blood, travels to her bones and nudges the builders.</p>
+      <p class="beat">Within a few hours, it's gone. That's the point: the quick visit is the signal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7: What makes it different -->
+<section class="scene scene-insights" id="s7" aria-labelledby="t7">
+  <div class="insights-head">
+    <p class="chapter-no">07</p>
+    <h2 id="t7">Two things that make it different</h2>
+  </div>
+  <div class="stack">
+    <article class="stack-card" id="balance" data-tone="build" style="--i:0">
+      <div class="stack-media">
+        <canvas aria-hidden="true"></canvas>
+        <img class="stack-still" src="img/crews.jpg" alt="">
+        <span class="stack-no" aria-hidden="true">1 of 2</span>
+      </div>
+      <div class="stack-body">
+        <h3>It builds, not just protects</h3>
+        <p class="toy-lede">Most osteoporosis medicines slow the demolition crew. Teriparatide boosts the builders. Compare them:</p>
+        <div class="seg" role="tablist" aria-label="Compare treatments">
+          <span class="seg-pill" aria-hidden="true"></span>
+          <button role="tab" data-mode="none" aria-selected="false" tabindex="-1">No medicine</button>
+          <button role="tab" data-mode="slow" aria-selected="false" tabindex="-1">Most medicines</button>
+          <button role="tab" data-mode="teri" aria-selected="true">Teriparatide</button>
+        </div>
+        <div class="bal" aria-hidden="true">
+          <div class="lane lane-build"><span>Builders</span><div><i></i></div></div>
+          <div class="lane lane-demo"><span>Demolition</span><div><i></i></div></div>
+          <svg class="bal-chart" viewBox="0 0 200 60" preserveAspectRatio="none"><path class="bal-base" d="M0 30 H200"/><path class="bal-line" d="M0 30 C 70 28, 130 16, 200 4"/></svg>
+          <div class="bal-axis"><span>Bone today</span><span>Over time</span></div>
+        </div>
+        <p class="toy-say" data-say aria-live="polite"></p>
+      </div>
+    </article>
+    <article class="stack-card" id="timing" data-verdict="idle" style="--i:1">
+      <div class="stack-media timing-media">
+        <img class="timing-bone-img" src="img/hero-bone.jpg" alt="">
+        <div class="timing-flood" aria-hidden="true"></div>
+        <span class="stack-no" aria-hidden="true">2 of 2</span>
+      </div>
+      <div class="stack-body">
+        <h3>A hormone's timing, turned into a medicine</h3>
+        <p class="toy-lede">This button is the hormone. The same molecule does opposite things depending on how long it stays.</p>
+        <div class="timing-trace"><canvas aria-hidden="true"></canvas><span>Messenger level</span></div>
+        <div class="timing-controls">
+          <button type="button" class="press">Press me</button>
+          <button type="button" class="ghost" data-reset>Start over</button>
+        </div>
+        <p class="toy-say" data-say aria-live="polite"></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 8: Months later -->
+<section class="scene" id="s8" aria-label="Months later">
+  <div class="pin">
+    <div class="scene-art" id="art8">
+      <img class="ai" data-src="img/meera-climb.jpg" alt="Months later, Meera confidently climbs the stairs">
+      <canvas class="film" data-film="climb" aria-hidden="true"></canvas>
+      <div class="art-fallback"></div>
+    </div>
+    <div class="copy">
+      <p class="chapter-no">08</p>
+      <p class="beat">Months later, Meera climbs the same steps.</p>
+      <p class="beat">Teriparatide helps build new bone and lowers the chance of fractures. Doctors usually prescribe it for people at high risk of breaking a bone.</p>
+      <div class="beat summary">
+        <p class="summary-label">In one sentence</p>
+        <p>Teriparatide is a copy of part of a natural hormone. Taken as a quick daily dose, it tells the bone builders to work harder, so weak bones get stronger.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="footer">
+  <div class="foot-grid">
+    <div>
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021318s059lbl.pdf">FORTEO (teriparatide) prescribing information, US FDA</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9465003/">Teriparatide and osteosarcoma risk: history, science and label updates (review, 2022)</a></li>
+        <li><a href="https://www.uniprot.org/uniprotkb/P01270/entry">Parathyroid hormone protein entry, UniProt P01270</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Notes</h2>
+      <p>Simplified for a general audience. Not medical advice. Meera is a fictional character. The 7-day model in the timing section is illustrative, not real data.</p>
+      <p>Made by Sai Rajasree Kasturi for Studio 5b. Built with help from AI tools: the pictures and animated scenes were generated with Google Gemini, and the timing dial, bead model and diagrams are coded. Details in the process note.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
