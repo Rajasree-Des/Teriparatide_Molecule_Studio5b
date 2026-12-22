@@ -97,3 +97,8 @@ if (!motion) await loadManifest();
 initAgeSlider($('#years'));
 initBalance($('#balance'));
 initTiming($('#timing'));
+
+// The science panel changes the page height: re-measure the pinned scenes below it.
+document.querySelectorAll('details.science').forEach(d => d.addEventListener('toggle', () => {
+  if (window.ScrollTrigger) requestAnimationFrame(() => window.ScrollTrigger.refresh());
+}));

@@ -512,3 +512,18 @@ header.top { background: linear-gradient(180deg, rgba(5,7,11,.92), rgba(5,7,11,.
   .stack-card .seg button { font-size: .6rem; letter-spacing: -.01em; }
   .beat { font-size: 1.08rem; }
 }
+
+/* Science panel: the precise mechanism, one tap away */
+.science { margin-top: 1.1rem; border-radius: 18px; background: rgba(12,17,28,.75); box-shadow: inset 0 0 0 1px rgba(255,200,61,.22); }
+.science summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: .95rem 1.2rem; font: 500 .9rem var(--display); color: var(--gold); border-radius: 18px; min-height: 48px; }
+.science summary::-webkit-details-marker { display: none; }
+.science summary::after { content: "+"; font: 300 1.4rem/1 var(--display); color: var(--gold); transition: transform .3s; }
+.science[open] summary::after { transform: rotate(45deg); }
+.science summary:hover { background: rgba(255,200,61,.06); }
+.science summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.science-body { padding: 0 1.2rem 1.1rem; font-size: .98rem; line-height: 1.55; color: #d5dceb; }
+.science-body p { margin: 0 0 .7rem; }
+.science-src { font-size: .8rem; color: var(--mute); margin: .2rem 0 0 !important; }
+.science[open] .science-body { animation: sci-in .4s ease both; }
+@keyframes sci-in { from { opacity: 0; transform: translateY(-4px); } }
