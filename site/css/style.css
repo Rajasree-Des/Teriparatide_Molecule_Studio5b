@@ -482,3 +482,33 @@ header.top { background: linear-gradient(180deg, rgba(5,7,11,.92), rgba(5,7,11,.
 .hero-word { display: inline-block; padding-right: .14em; margin-right: -.14em; font-size: clamp(3rem, 6vw, 7.6rem); max-width: 100%; }
 
 .maker { color: #fff; font-weight: 700; letter-spacing: .05em; }
+
+/* ===== Phone fixes ===== */
+@media (max-width: 760px) {
+  /* Hero: keep everything inside the screen */
+  .hero .pin { grid-template-columns: minmax(0, 1fr); padding-left: 1.25rem; padding-right: 1.25rem; }
+  .hero-left { min-width: 0; max-width: 100%; }
+  .hero-word { font-size: 11.2vw; margin-bottom: .8rem; }
+  .hero .title, .hero .lede { max-width: 100%; overflow-wrap: break-word; }
+  .hero-mol { width: 88vw; max-width: 44svh; }
+  /* Header: solid enough that scrolling text never shows through it */
+  header.top { padding: .9rem 1.25rem .9rem; background: rgba(5,7,11,.94); -webkit-mask-image: none; mask-image: none;
+    box-shadow: 0 1px 0 rgba(233,238,245,.06); }
+  .brand { font-size: 1rem; }
+  /* Story scenes: bigger pictures, less empty space under the text */
+  .pin { padding-top: 4.2rem; padding-bottom: 1.5rem; gap: .6rem; }
+  .scene-art { max-height: 50svh; max-width: min(94vw, 50svh); }
+  .js.motion .copy { min-height: 24svh; }
+  .beat { font-size: 1.15rem; line-height: 1.4; }
+  .chapter-no { font-size: 2.1rem; margin-bottom: .4rem; }
+  /* Dial and cards: comfortable tap targets, no overflow */
+  .dial-stage > *, .stack-body { min-width: 0; }
+  .stack-body { padding: 1.3rem 1.2rem 1.5rem; }
+  .stack-body h3 { font-size: 1.4rem; }
+  .press, .ghost { min-height: 48px; }
+  .insights-head { padding: 0 .1rem; }
+}
+@media (max-width: 380px) {
+  .stack-card .seg button { font-size: .6rem; letter-spacing: -.01em; }
+  .beat { font-size: 1.08rem; }
+}
