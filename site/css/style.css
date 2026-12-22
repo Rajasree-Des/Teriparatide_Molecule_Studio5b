@@ -480,3 +480,5 @@ header.top { background: linear-gradient(180deg, rgba(5,7,11,.92), rgba(5,7,11,.
 }
 /* Keep the last glyph's gold fill inside the box (negative tracking pushed it past the edge) */
 .hero-word { display: inline-block; padding-right: .14em; margin-right: -.14em; font-size: clamp(3rem, 6vw, 7.6rem); max-width: 100%; }
+
+.maker { color: #fff; font-weight: 700; letter-spacing: .05em; }

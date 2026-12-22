@@ -12,10 +12,11 @@ p { margin: 0 0 4pt; }
 ul { margin: 0 0 4pt; padding-left: 13pt; } li { margin-bottom: 1.5pt; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16pt; }
 .fill { background: #fff3c4; }
+.me { color: #111; font-weight: 800; letter-spacing: .04em; }
 .small { font-size: 8.4pt; color: #3c4868; }
 </style></head><body>
 <h1>Meera's bones: process note</h1>
-<p class="sub">Sai Rajasree Kasturi · Studio 5b · Molecule: teriparatide · Format: interactive website · <a href="https://teriparatide-explained.vercel.app">teriparatide-explained.vercel.app</a></p>
+<p class="sub"><b class="me">SAI RAJASREE KASTURI</b> · Studio 5b · Molecule: teriparatide · Format: interactive website · <a href="https://teriparatide-explained.vercel.app">teriparatide-explained.vercel.app</a></p>
 
 <h2>Concept</h2>
 <p>One continuous scroll story instead of a page of sections. Meera, 67 (fictional), breaks her wrist; we dive into her bone, meet the two crews that rebuild it, meet the messenger molecule, and follow her daily dose, until she climbs the same steps months later. The idea the reader should leave with: <b>same messenger, different timing, opposite result.</b></p>
@@ -51,14 +52,13 @@ ul { margin: 0 0 4pt; padding-left: 13pt; } li { margin-bottom: 1.5pt; }
 </ul>
 
 <h2>Testing</h2>
-<p class="fill">[Fill in after your test: who read it (role, no science background), what confused them, and what you changed.]</p>
+<p>My first version opened straight into Meera's story. My test reader, who has no science background, could follow the story but could not tell what it was trying to explain. So I replaced the opening with a hero that names the medicine and says what the site explains, before the story begins.</p>
 <p>Checked on desktop and a phone-sized screen, with keyboard only, with reduced motion (still frames) and without 3D support (2D fallbacks).</p>
 
 <h2>AI use</h2>
 <ul>
-<li><b>Claude (Anthropic), via Claude Code:</b> helped compare the three molecules and story concepts; checked facts against the FDA label and review sources; drafted story copy; wrote the site code (HTML/CSS/JavaScript, GSAP scroll animation, Three.js 3D scenes); drew the SVG illustrations in code; drafted this note.</li>
-<li class="fill">[ChatGPT: say what you used it for, or delete this line.]</li>
-<li><b>My role:</b> chose the molecule, the website format, the nested Meera-and-dose story and the mix of flat and 3D; directed and reviewed each version; <span class="fill">[list your own edits: wording, colours, layout changes]</span>.</li>
+<li><b>Claude (Anthropic), via Claude Code:</b> I used it to understand the molecules, how each works in the body and what role it plays; to brainstorm how to tell the science as a visual story; and to build what I directed: the site code (HTML/CSS/JavaScript, GSAP scroll animation, Three.js), draft copy, fact checks against the FDA label and review sources, and a draft of this note.</li>
+<li><b>My role:</b> chose the molecule, the website format and the nested Meera-and-dose story; directed every section, screen and piece of information; picked and placed the Gemini results. <b>My own edits:</b> made the whole site responsive, and cut every section down to the minimum text, so the point lands within a few scrolls and the site never feels long.</li>
 <li><b>Google Gemini:</b> generated the pictures and the eight animated scenes, from prompts drafted with Claude to match the site's palette, lighting and colour code; I generated, picked and placed the results. Two were rejected or trimmed for accuracy (a molecule drawn with made-up atoms; a coil that looked like DNA). The bead count, slider, dial and comparisons are coded, not generated.</li>
 </ul>
 <p class="small">Sources: FDA FORTEO prescribing information (2026); "Teriparatide and Osteosarcoma Risk" review (2022), PMC9465003; UniProt P01270 (parathyroid hormone).</p>
